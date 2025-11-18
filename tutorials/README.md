@@ -69,9 +69,26 @@ Godot Engine과 Blender를 기초부터 마스터 레벨까지 학습할 수 있
   - 전환 효과
   - 데이터 전달
 
-- 03. 입력 시스템 (예정)
-- 04. 리소스 관리 (예정)
-- 05. UI 시스템 (예정)
+- [03. UI 시스템 완전 정복 Part 1](godot/02-intermediate/03-ui-system-complete-part1.md)
+  - Control 노드 상세
+  - Layout 시스템과 Anchor
+  - Container 완전 가이드
+  - Button과 입력 위젯
+  - Label과 텍스트 표시
+
+- [03. UI 시스템 완전 정복 Part 2](godot/02-intermediate/03-ui-system-complete-part2.md)
+  - Slider와 Range 위젯
+  - OptionButton, MenuButton
+  - ItemList와 Tree
+  - TabContainer 시스템
+  - Popup과 Dialog
+
+- [04. 입력 시스템 완전 정복](godot/02-intermediate/04-input-system-complete.md)
+  - Input Map 설정 상세
+  - 키보드, 마우스, 게임패드, 터치
+  - 입력 버퍼링과 코요테 타임
+  - 멀티플레이어 입력
+  - 입력 최적화 패턴
 
 ### 03. 고급 (Advanced)
 
@@ -84,20 +101,32 @@ Godot Engine과 Blender를 기초부터 마스터 레벨까지 학습할 수 있
   - 조인트
   - 고급 물리
 
-- 02. 애니메이션 시스템 (예정)
-- 03. 셰이더 프로그래밍 (예정)
-- 04. 상태 머신 (예정)
-- 05. AI 및 내비게이션 (예정)
+- [02. 쉐이더 프로그래밍 완전 정복](godot/03-advanced/02-shader-programming.md)
+  - 쉐이더 기본 개념과 구조
+  - Godot 쉐이더 언어 (Uniform, 내장 함수)
+  - 2D 쉐이더 (색상, 왜곡, 용해, 아웃라인)
+  - 3D 쉐이더 (PBR, 정점 변형, 홀로그램, 물)
+  - 파티클 쉐이더
+  - 실전 예제 (체력바, 피격 효과, 포털, 글리치)
+
+- [03. 애니메이션 시스템 완전 정복](godot/03-advanced/03-animation-system-complete.md)
+  - AnimationPlayer 완전 정복
+  - AnimationTree와 상태 머신
+  - 2D 스프라이트 애니메이션 (AnimatedSprite2D)
+  - 3D 스켈레탈 애니메이션 (루트 모션, IK)
+  - Tween 코드 애니메이션
+  - 실전 예제 (캐릭터, UI, 이펙트, 보스 등장)
 
 ### 04. 전문가 (Expert)
 
 프로덕션 레벨의 최적화와 고급 기술
 
-- 01. 성능 최적화 (예정)
-- 02. 멀티플레이어 네트워킹 (예정)
-- 03. 플러그인 개발 (예정)
-- 04. 에디터 확장 (예정)
-- 05. C# 통합 (예정)
+- [01. 게임 빌드 및 배포 완벽 가이드](godot/04-expert/01-build-and-export.md)
+  - Export 준비 및 체크리스트
+  - Export Template 설치
+  - 플랫폼별 Export (Windows, macOS, Linux, Android, iOS, Web)
+  - 최적화 (텍스처 압축, 파일 크기, PCK 암호화)
+  - 배포 및 퍼블리싱 (Steam, itch.io, Google Play, App Store)
 
 ---
 
@@ -382,8 +411,15 @@ File > Export > glTF 2.0
 
 ## ✨ 업데이트 로그
 
-### 2025-11-18 (최신)
-**완전한 게임 제작 가이드 추가:**
+### 2025-11-18 (최신) - 초상세 튜토리얼 업데이트
+**매우 상세한 Godot 시스템 가이드 추가:**
+- ✅ UI 시스템 완전 정복 Part 1 & 2 (Control, Layout, Anchor, Container, Widget)
+- ✅ 입력 시스템 완전 정복 (Input Map, 키보드, 마우스, 게임패드, 터치, 최적화)
+- ✅ 쉐이더 프로그래밍 완전 정복 (2D/3D 쉐이더, 실전 예제)
+- ✅ 애니메이션 시스템 완전 정복 (AnimationPlayer, AnimationTree, 상태 머신, Tween)
+- ✅ 게임 빌드 및 배포 완벽 가이드 (전 플랫폼 Export, 퍼블리싱)
+
+**완전한 게임 제작 가이드:**
 - ✅ 2D 플랫포머 게임 완전 제작 가이드
 - ✅ 2D 아이소메트릭 게임 완전 제작 가이드
 - ✅ 3D 1인칭 (FPS) 게임 완전 제작 가이드
@@ -399,7 +435,7 @@ File > Export > glTF 2.0
 - ✅ Blender to Godot 완전한 워크플로우
 - ✅ 캐릭터 제작부터 게임 임포트까지 전체 과정
 
-**총 튜토리얼 수: 21개** (9,000+ 라인)
+**총 튜토리얼 수: 28개** (15,000+ 라인)
 
 ### 2025-11-18 (초기)
 - ✅ Godot 기초 튜토리얼 5개 완성
