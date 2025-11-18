@@ -134,8 +134,18 @@ Godot Engine과 Blender를 기초부터 마스터 레벨까지 학습할 수 있
   - 모디파이어 시스템
   - 실전 프로젝트
 
-- 02. 재질과 텍스처 (예정)
-- 03. UV 언래핑 (예정)
+- [02. 재질과 텍스처](blender/02-intermediate/02-materials-and-textures.md)
+  - 셰이더 에디터
+  - Principled BSDF
+  - PBR 워크플로우
+  - 게임 에셋용 재질
+
+- [03. UV 언래핑](blender/02-intermediate/03-uv-unwrapping.md)
+  - UV 언래핑 기초
+  - 심(Seam) 배치 전략
+  - UV 편집 도구
+  - 게임 에셋 최적화
+
 - 04. 셰이더 노드 (예정)
 - 05. 라이팅 기초 (예정)
 
@@ -143,8 +153,18 @@ Godot Engine과 Blender를 기초부터 마스터 레벨까지 학습할 수 있
 
 애니메이션과 리깅
 
-- 01. 애니메이션 원리 (예정)
-- 02. 리깅 시스템 (예정)
+- [01. 애니메이션 기초](blender/03-advanced/01-animation-basics.md)
+  - 키프레임 애니메이션
+  - 타임라인과 도프시트
+  - 그래프 에디터
+  - NLA 에디터
+
+- [02. 리깅 기초](blender/03-advanced/02-rigging-basics.md)
+  - Armature 생성
+  - Bone 편집 및 부모 설정
+  - Weight Painting (스키닝)
+  - Rigify 자동 리깅
+
 - 03. 고급 라이팅 (예정)
 - 04. 렌더링 최적화 (예정)
 - 05. 컴포지팅 (예정)
@@ -161,35 +181,99 @@ Godot Engine과 Blender를 기초부터 마스터 레벨까지 학습할 수 있
 
 ---
 
+## 🎯 완전한 게임 프로젝트
+
+실제로 작동하는 완전한 게임 만들기
+
+### [2D 플랫포머 게임](godot/projects/01-2d-platformer-complete.md)
+- 플레이어 움직임 (걷기, 달리기, 점프)
+- 적 AI (순찰, 추격)
+- 수집 아이템 (코인, 파워업)
+- 체력 및 점수 시스템
+- 세이브/로드 시스템
+- 메뉴 및 UI
+
+### [2D 아이소메트릭 게임](godot/projects/02-2d-isometric-game.md)
+- 아이소메트릭 타일맵
+- 8방향 캐릭터 이동
+- Y-Sort 깊이 정렬
+- 인벤토리 시스템
+- 건물 배치 시스템
+- 농작물 시스템
+
+### [3D 1인칭 게임 (FPS)](godot/projects/03-3d-first-person-game.md)
+- FPS 컨트롤러 (걷기, 달리기, 웅크리기, 점프)
+- 마우스 look 시스템
+- 무기 시스템 (발사, 재장전, 조준)
+- 적 AI (순찰, 추격, 공격)
+- 네비게이션 메시
+- UI (HUD, 크로스헤어, 체력, 탄약)
+
+### [3D 3인칭 게임](godot/projects/04-3d-third-person-game.md)
+- 3인칭 카메라 시스템
+- 캐릭터 컨트롤러 (이동, 회피)
+- AnimationTree 블렌드 시스템
+- 타겟 락온 시스템
+- 콤보 전투 시스템
+- 스태미나 시스템
+- 보스 전투 (페이즈)
+
+---
+
 ## 🔄 통합 워크플로우
 
-Godot와 Blender를 함께 사용하기
+### [Blender to Godot 완전한 파이프라인](pipeline/blender-to-godot-complete.md)
+Blender에서 게임 에셋을 만들어 Godot로 임포트하는 전체 과정
 
-### Blender → Godot 파이프라인
-1. **모델링**: Blender에서 3D 모델 제작
-2. **텍스처**: UV 언래핑 및 텍스처 베이킹
-3. **애니메이션**: 캐릭터 리깅 및 애니메이션
-4. **익스포트**:
-   - `.gltf` / `.glb` (권장)
-   - `.fbx` (대안)
-   - `.obj` (정적 메시만)
-5. **임포트**: Godot에서 사용
+#### 포함 내용:
+1. **캐릭터 제작** (Blender)
+   - 게임용 모델링 가이드라인
+   - UV 언래핑 전략
+   - PBR 텍스처 베이킹
+   - Rigify 자동 리깅
+   - 게임 애니메이션 제작
 
-### 권장 익스포트 설정 (Blender)
+2. **환경 에셋 제작**
+   - 모듈러 레벨 피스
+   - LOD (Level of Detail)
+   - 최적화 기법
+
+3. **Export 설정**
+   - glTF 2.0 완벽 설정
+   - FBX 대안
+   - 파일 구조
+
+4. **Godot Import**
+   - Import 설정 상세
+   - 재질 설정
+   - 애니메이션 처리
+
+5. **문제 해결**
+   - 일반적인 문제와 해결법
+   - 최적화 팁
+   - 퍼포먼스 테스트
+
+### 빠른 참조
+
+#### Blender Export 설정
 ```
 File > Export > glTF 2.0
 - Format: glTF Binary (.glb)
 - Include: Selected Objects
 - Transform: +Y Up
 - Geometry: Apply Modifiers
-- Animation: Animations checked
+- Armature: Export Deformation Bones Only
+- Animation: Export all Armature Actions
 ```
 
-### Godot 임포트 설정
+#### Godot Import 설정
 ```
-임포트 도크에서:
+.glb 파일 선택 > Import 탭:
 - Root Type: Node3D
-- Root Name: 모델명
+- Meshes: Generate LODs On
+- Materials: Location: Mesh
+- Animation: Import On
+- Skeleton: Create Skeleton On
 ```
 
 ---
@@ -298,7 +382,26 @@ File > Export > glTF 2.0
 
 ## ✨ 업데이트 로그
 
-### 2025-11-18
+### 2025-11-18 (최신)
+**완전한 게임 제작 가이드 추가:**
+- ✅ 2D 플랫포머 게임 완전 제작 가이드
+- ✅ 2D 아이소메트릭 게임 완전 제작 가이드
+- ✅ 3D 1인칭 (FPS) 게임 완전 제작 가이드
+- ✅ 3D 3인칭 액션 게임 완전 제작 가이드
+
+**Blender 고급 튜토리얼:**
+- ✅ 애니메이션 기초 (키프레임, 타임라인, NLA)
+- ✅ 리깅 기초 (Armature, Weight Painting, Rigify)
+- ✅ 재질과 텍스처 (PBR, 게임용 최적화)
+- ✅ UV 언래핑 (심 배치, 최적화)
+
+**파이프라인:**
+- ✅ Blender to Godot 완전한 워크플로우
+- ✅ 캐릭터 제작부터 게임 임포트까지 전체 과정
+
+**총 튜토리얼 수: 21개** (9,000+ 라인)
+
+### 2025-11-18 (초기)
 - ✅ Godot 기초 튜토리얼 5개 완성
 - ✅ Godot 중급 튜토리얼 2개 완성
 - ✅ Godot 고급 튜토리얼 1개 완성
@@ -307,9 +410,10 @@ File > Export > glTF 2.0
 - ✅ 메인 README 작성
 
 ### 예정
-- Godot: 입력 시스템, UI 시스템, 애니메이션
-- Blender: 재질, 텍스처, 라이팅, 리깅
-- 통합 워크플로우 심화 가이드
+- Godot: 입력 시스템, UI 시스템 심화
+- Blender: 고급 라이팅, 렌더링, 컴포지팅
+- 추가 게임 장르 (탑다운, 퍼즐, RPG)
+- VR/AR 게임 개발
 
 ---
 
